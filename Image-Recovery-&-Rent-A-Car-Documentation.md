@@ -1,22 +1,21 @@
 # Algoritmos y Estructuras de Datos II
-# Proyecto II
-## Image Recovery & Rent a Car
+# Proyecto II - Image Recovery & Rent a Car
 
 ***
 
-_**Descripción del problema**_
+### _**Descripción del problema**_
 
 ***
 
-_**Diagrama de clases**_
+### _**Diagrama de clases**_
 
 ***
 
-**_Descripción de las estructuras de datos desarrolladas_**
+### **_Descripción de las estructuras de datos desarrolladas_**
 
 ***
 
-_**Descripción de los algoritmos desarrollados**_
+### _**Descripción de los algoritmos desarrollados**_
 
 ***
 
