@@ -29,7 +29,7 @@ _Image Recovery:_
 
 2. **Detección de colores de la imagen**: El algoritmo funciona como una búsqueda secuencial anidada dentro de otra búsqueda secuencial. Su función es recorrer la imagen cargada como una matriz, donde cada celda (y,x) representa un pixel de un determinado color, el algoritmo guarda los colores encontrados en un vector y descarta el color blanco (ya que esta es la parte faltante de la imagen). Los colores se representan como un vector de tres posiciones que contiene valores enteros de la escala BGR.
 
-3. **Función fitness**: 
+3. **Función fitness**: La funcion fitness que tiene cada Individual es mejor mientras menos sea su valor numero, esto porque para calcular este valor se utilizan los porcentajes de color que tiene cada uno de los individuos y se compara con los porcentajes de referencia de la imagen. La operacion que se realiza es una sumatoria de las diferencias de cada porcentaje del Individual con su valor de referencia.
     
 ***
 ### Integrantes:
