@@ -19,6 +19,8 @@ La interfaz de la aplicación debe permitir la visualización de los individuos 
 _Image Recovery:_
 ![Diagrama de clases UML](https://github.com/juanda0712/Proyecto-2-ImageRecovery-RentACar/blob/master/Image%20Recovery%20Class%20Diagram.png)
 ***
+![Diagrama de clases UML]()
+***
 
 ### **_Descripción de las estructuras de datos desarrolladas_**
 
