@@ -33,7 +33,7 @@ _Image Recovery:_
 
 3. **Función fitness**: La funcion fitness que tiene cada Individual es mejor mientras menos sea su valor numero, esto porque para calcular este valor se utilizan los porcentajes de color que tiene cada uno de los individuos y se compara con los porcentajes de referencia de la imagen. La operacion que se realiza es una sumatoria de las diferencias de cada porcentaje del Individual con su valor de referencia.
 
-4.**Backtracking**: el programa recorre el grafo, ruta por ruta sumando los valores requeridos, luego los compara y da al usuario la ruta más corta, el algoritmo toma una ruta completa la mayoría de veces y la compara con las otras.
+4. **Backtracking**: el programa recorre el grafo, ruta por ruta sumando los valores requeridos, luego los compara y da al usuario la ruta más corta, el algoritmo toma una ruta completa la mayoría de veces y la compara con las otras.
     
 ***
 ### Integrantes:
