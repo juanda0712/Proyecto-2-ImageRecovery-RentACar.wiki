@@ -12,6 +12,8 @@ El algoritmo se llevará a cabo partiendo de una generación inicial, en la que 
 La interfaz de la aplicación debe permitir la visualización de los individuos con mejor fitness de cada generación a medida que avanza el algoritmo. El usuario puede visualizar el individuo de la siguiente generación por medio de un botón "Siguiente" hasta llegar al individuo de la generación final, es decir, el más óptimo según el algoritmo. 
 ***
 
+**Rent a Car**: el usuario inicia con dando un int que decide el numero de ciudades que se crearan, luego el programa crea de forma aleatoria crea el numero de ciudades con nombres diferentes y 4 aristas que simbolizan las carreteras, cada una con valores diferentes de acceso, luego de que el usuario escoja la ciudad de destino se utiliza el backtracking para encontrar la ruta más corta. 
+
 ### _**Diagrama de clases**_
 
 _Image Recovery:_
@@ -30,6 +32,8 @@ _Image Recovery:_
 2. **Detección de colores de la imagen**: El algoritmo funciona como una búsqueda secuencial anidada dentro de otra búsqueda secuencial. Su función es recorrer la imagen cargada como una matriz, donde cada celda (y,x) representa un pixel de un determinado color, el algoritmo guarda los colores encontrados en un vector y descarta el color blanco (ya que esta es la parte faltante de la imagen). Los colores se representan como un vector de tres posiciones que contiene valores enteros de la escala BGR.
 
 3. **Función fitness**: La funcion fitness que tiene cada Individual es mejor mientras menos sea su valor numero, esto porque para calcular este valor se utilizan los porcentajes de color que tiene cada uno de los individuos y se compara con los porcentajes de referencia de la imagen. La operacion que se realiza es una sumatoria de las diferencias de cada porcentaje del Individual con su valor de referencia.
+
+4.**Backtracking**: el programa recorre el grafo, ruta por ruta sumando los valores requeridos, luego los compara y da al usuario la ruta más corta, el algoritmo toma una ruta completa la mayoría de veces y la compara con las otras.
     
 ***
 ### Integrantes:
