@@ -30,6 +30,7 @@ La interfaz de la aplicación debe permitir la visualización de los individuos 
 3. **Función fitness**: 
     
 ***
+### _Bugs_:
 
 ### Integrantes:
 
