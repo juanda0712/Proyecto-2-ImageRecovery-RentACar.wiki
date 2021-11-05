@@ -18,11 +18,16 @@ La interfaz de la aplicación debe permitir la visualización de los individuos 
 
 ### **_Descripción de las estructuras de datos desarrolladas_**
 
+1. **Vector**: El vector se utilizó en el proyecto de Image Recovery para guardar los individuos de una población y acceder a cada uno de ellos mediante índices; para guardar los genes (en este caso colores) de cada individuo y acceder a ellos más fácilmente. Se utilizó el vector porque es una estructuras de datos incluida en C++ y de fácil manejo de los datos, además de ser dinámica y no especificar un tamaño de arreglo inicial.  
 ***
 
 ### _**Descripción de los algoritmos desarrollados**_
 
-1. **Algoritmo genético**: El algoritmo genético utilizado en el programa sirve para obtener los posibles cuadros faltantes de la imagen. En su estructura radica la selección de los mejores posibles cuadros, luego la combinación de estos cuadros para obtener uno más cercano al diseño de la imagen, luego una alteración o mutación que cambia un poco los colores del cuadro para generar variedad entre ellos y mayor número de posibles cuadros. Los "individuos" son representados por los cuadros que completan la imagen, y el cromosoma de cada uno de ellos contiene el número de pixeles requeridos para la sección faltante (estos son los genes del individuo, 1 si el pixel es de un determinado color y 0 si no lo es).
+1. **Algoritmo genético**: El algoritmo genético utilizado en el programa sirve para obtener los posibles cuadros faltantes de la imagen. En su estructura radica la selección de los mejores posibles cuadros, luego la combinación de estos cuadros para obtener uno más cercano al diseño de la imagen, luego una alteración o mutación que cambia un poco los colores del cuadro para generar variedad entre ellos y mayor número de posibles cuadros. Los "individuos" son representados por los cuadros que completan la imagen, y el cromosoma de cada uno de ellos contiene el número de pixeles requeridos para la sección faltante (estos son los genes del individuo, los cuales están representados por los colores que completarían la parte faltante).
+
+2. **Detección de colores de la imagen**: El algoritmo funciona como una búsqueda secuencial anidada dentro de otra búsqueda secuencial. Su función es recorrer la imagen cargada como una matriz, donde cada celda (y,x) representa un pixel de un determinado color, el algoritmo guarda los colores encontrados en un vector y descarta el color blanco (ya que esta es la parte faltante de la imagen). Los colores se representan como un vector de tres posiciones que contiene valores enteros de la escala BGR.
+
+3. **Función fitness**: 
     
 ***
 
