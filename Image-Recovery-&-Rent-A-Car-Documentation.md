@@ -14,6 +14,8 @@ La interfaz de la aplicación debe permitir la visualización de los individuos 
 
 ### _**Diagrama de clases**_
 
+_Image Recovery:_
+
 ***
 
 ### **_Descripción de las estructuras de datos desarrolladas_**
