@@ -31,7 +31,7 @@ La interfaz de la aplicación debe permitir la visualización de los individuos 
     
 ***
 ### _Bugs_:
-
+1. Dentro del backtracking, si la diferencia de entre las variables de la arista (la gasolina usada) tienen un gran margen no realiza el recorrido completo de esa ruta, pero si es un margen menor si lo realiza.
 ### Integrantes:
 
 * Eduardo Bolívar Minguet
